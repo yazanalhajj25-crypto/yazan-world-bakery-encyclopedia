@@ -279,3 +279,8 @@ footer .footer-brand{display:flex;align-items:center;gap:10px;font:600 12px 'Cai
  .modal-fav{top:9px;right:9px;width:32px;height:32px}
  [dir=ltr] .modal-fav{right:auto;left:9px}
 }
+
+.favorite-btn{position:absolute;left:12px;top:12px;border:1px solid #e8e0d0;border-radius:50%;width:34px;height:34px;background:#fffdf2ed;color:#956d39;font-size:21px;line-height:1;cursor:pointer;z-index:2;box-shadow:0 3px 10px #23372f16;transition:.18s}
+.favorite-btn:hover,.favorite-btn.saved{background:#f5e5c7;color:#a24e31;border-color:#dfbe8d}
+[dir=ltr] .favorite-btn{left:auto;right:12px}
+@media(max-width:560px){.favorite-btn{left:7px;top:7px;width:27px;height:27px;font-size:17px}[dir=ltr] .favorite-btn{left:auto;right:7px}}
