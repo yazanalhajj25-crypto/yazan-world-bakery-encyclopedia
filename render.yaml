@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: yazan-world-bakery-encyclopedia
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
