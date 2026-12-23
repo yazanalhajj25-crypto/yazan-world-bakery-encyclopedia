@@ -1,1 +1,132 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#173d35"><meta name="description" content="موسوعة يزن للمخبوزات العالمية — مرجع عربي وإنجليزي لأنواع الخبز والمخبوزات ومواصفاتها واستخداماتها."><title>موسوعة يزن للمخبوزات العالمية | Yazan's World Bakery Encyclopedia</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head><body><header class="topbar"><a class="brand" href="#"><span class="brand-mark">Y</span><span><b data-i="brand">موسوعة يزن للمخبوزات العالمية</b><small>YAZAN'S WORLD BAKERY ENCYCLOPEDIA</small></span></a><div class="top-actions"><button id="langBtn" class="lang-btn">English</button><a class="about-link" href="#about" data-i="about">عن الموسوعة</a></div></header><main><section class="hero"><div class="hero-copy"><span class="eyebrow" data-i="eyebrow">مرجعك الشامل لعالم المخبوزات</span><h1 data-i="heroTitle">اكتشف عالم الخبز<br><em>من حول العالم</em></h1><p data-i="heroText">موسوعة معرفية تجمع أنواع الخبز والمخبوزات، أسمائها، مواصفاتها، أوزانها، مقاساتها واستخداماتها في مكان واحد.</p><div class="hero-points"><span>✦ <span data-i="point1">عربي وإنجليزي</span></span><span>✦ <span data-i="point2">تصنيفات عالمية</span></span><span>✦ <span data-i="point3">مواصفات عملية</span></span></div></div><div class="hero-art"><div class="hero-photo"></div><div class="floating-note"><strong id="categoryCount">11</strong><span><span data-i="groups">تصنيفاً رئيسياً</span> · <b id="itemCount">89</b> <span data-i="count">صنف</span></span></div><div class="bread-stamp">BAKED<br>WITH<br>KNOWLEDGE</div></div></section><section class="search-area"><div class="search-heading"><div><span class="eyebrow" data-i="library">المكتبة</span><h2 data-i="explore">استكشف أصناف المخبوزات</h2></div><span class="result-count" id="resultCount"></span></div><div class="search-box"><span>⌕</span><input id="searchInput" type="search" data-placeholder="placeholder" placeholder="ابحث باسم الخبز أو النوع أو الاستخدام..."><button id="clearSearch" aria-label="Clear search">×</button></div><div class="catalog-tools"><button id="favoritesBtn" class="tool-btn">☆ <span data-i="favorites">المفضلة</span></button><label class="sort-wrap"><span data-i="sort">ترتيب</span><select id="sortSelect"><option value="default" data-i="sortDefault">الترتيب الأصلي</option><option value="az" data-i="sortAZ">الاسم أ–ي</option><option value="za" data-i="sortZA">الاسم ي–أ</option></select></label><span id="photoCount" class="photo-count"></span></div><div class="filters" id="filters"></div><div class="catalog" id="catalog"></div><div id="emptyState" class="empty" hidden data-i="empty">لا توجد نتائج. جرّب كلمة بحث أخرى.</div></section><section class="guide" id="about"><div><span class="eyebrow" data-i="guideEyebrow">دليل المواصفات</span><h2 data-i="guideTitle">كيف تقرأ مواصفات المنتج؟</h2><p data-i="guideText">تختلف الأوزان والمقاسات حسب وصفة المخبز والسوق والعميل. القيم المذكورة في بطاقات الموسوعة نطاقات إرشادية شائعة وليست مواصفة إلزامية.</p></div><div class="spec-grid"><article><b>01</b><strong data-i="weight">الوزن</strong><span data-i="weightText">وزن القطعة أو العبوة بالغرام أو الكيلوغرام.</span></article><article><b>02</b><strong data-i="size">المقاس</strong><span data-i="sizeText">القطر أو الطول أو العرض أو السماكة.</span></article><article><b>03</b><strong data-i="use">الاستخدام</strong><span data-i="useText">نوع الساندويش أو الوجبة المناسبة.</span></article><article><b>04</b><strong data-i="storage">التخزين</strong><span data-i="storageText">درجة الحفظ وطريقة التقديم والتجهيز.</span></article></div></section><section class="note-strip"><span>✳</span><p data-i="note">ملاحظة: الأوزان والمقاسات تقريبية للتعريف والمقارنة. يجب اعتماد مواصفة المورد أو بطاقة المنتج عند الشراء أو التصنيع.</p></section></main><footer><div class="footer-brand"><span class="brand-mark">Y</span><b data-i="brand">موسوعة يزن للمخبوزات العالمية</b></div><span>YAZAN'S WORLD BAKERY ENCYCLOPEDIA</span><span>© <span id="year"></span></span></footer><div class="modal-backdrop" id="modal" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Close">×</button><img id="modalImage" alt=""><button id="modalFav" class="modal-fav" aria-label="Save to favorites">☆</button><div id="modalFallback" hidden></div><div class="modal-body"><span class="eyebrow" id="modalCategory"></span><h2 id="modalTitle"></h2><p id="modalDescription"></p><div class="modal-specs" id="modalSpecs"></div><div class="modal-uses"><b data-i="uses">الاستخدامات الشائعة</b><p id="modalUses"></p></div></div></section></div><script src="data.js"></script><script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#152f29">
+<meta name="description" content="موسوعة يزن للمخبوزات العالمية — مرجع عربي وإنجليزي لأنواع الخبز والمخبوزات ومواصفاتها واستخداماتها.">
+<title>موسوعة يزن للمخبوزات العالمية | Yazan's World Bakery Encyclopedia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="Yazan's World Bakery Encyclopedia">
+    <span class="brand-mark"><span>Y</span><i>✦</i></span>
+    <span class="brand-copy"><b data-i="brand">موسوعة يزن للمخبوزات العالمية</b><small>YAZAN'S WORLD BAKERY ENCYCLOPEDIA</small></span>
+  </a>
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="#library" class="nav-link active"><span class="nav-dot">⌂</span><span data-i="navHome">الرئيسية</span></a>
+    <a href="#filters" class="nav-link"><span class="nav-dot">▦</span><span data-i="navCategories">الأقسام</span></a>
+    <a href="#about" class="nav-link"><span class="nav-dot">ⓘ</span><span data-i="about">عن الموسوعة</span></a>
+  </nav>
+  <div class="top-actions">
+    <button id="langBtn" class="lang-btn">English <span>↗</span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow"><i></i><span data-i="eyebrow">مرجعك الشامل لعالم المخبوزات</span></span>
+    <h1 data-i="heroTitle">اكتشف عالم الخبز<br><em>من حول العالم</em></h1>
+    <p data-i="heroText">موسوعة معرفية تجمع أنواع الخبز والمخبوزات، أسمائها، مواصفاتها، أوزانها، مقاساتها واستخداماتها في مكان واحد.</p>
+    <div class="hero-points">
+      <span><b>01</b><span data-i="point1">عربي وإنجليزي</span></span>
+      <span><b>02</b><span data-i="point2">تصنيفات عالمية</span></span>
+      <span><b>03</b><span data-i="point3">مواصفات عملية</span></span>
+    </div>
+  </div>
+  <div class="hero-art" aria-label="Freshly baked bread">
+    <div class="hero-photo"></div>
+    <div class="hero-photo-shade"></div>
+    <div class="hero-caption"><span>THE WORLD OF BAKERY</span><b>Made to be explored.</b></div>
+    <div class="floating-note">
+      <div><strong id="itemCount">89</strong><span data-i="count">صنف</span></div>
+      <i></i>
+      <div><strong id="categoryCount">11</strong><span data-i="groups">تصنيفاً رئيسياً</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="search-area" id="library">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow dark"><i></i><span data-i="library">المكتبة</span></span>
+      <h2 data-i="explore">استكشف أصناف المخبوزات</h2>
+      <p class="section-subtitle" data-i="libraryText">ابحث، تصفّح الأقسام، وافتح أي صنف لمشاهدة مواصفاته واستخداماته.</p>
+    </div>
+    <div class="result-count" id="resultCount"></div>
+  </div>
+
+  <div class="search-panel">
+    <div class="search-box">
+      <span class="search-icon">⌕</span>
+      <input id="searchInput" type="search" data-placeholder="placeholder" placeholder="ابحث باسم الخبز أو النوع أو الاستخدام..." aria-label="Search products">
+      <button id="clearSearch" aria-label="Clear search">×</button>
+    </div>
+    <div class="catalog-tools">
+      <button id="favoritesBtn" class="tool-btn">☆ <span data-i="favorites">المفضلة</span></button>
+      <label class="sort-wrap"><span data-i="sort">ترتيب</span><select id="sortSelect"><option value="default" data-i="sortDefault">الترتيب الأصلي</option><option value="az" data-i="sortAZ">الاسم أ–ي</option><option value="za" data-i="sortZA">الاسم ي–أ</option></select></label>
+      <span id="photoCount" class="photo-count"></span>
+    </div>
+  </div>
+
+  <div class="filters-head"><b data-i="browseBy">تصفّح حسب النوع</b><span data-i="chooseCategory">اختر قسماً لعرض أصنافه</span></div>
+  <div class="filters" id="filters"></div>
+
+  <section id="pizzaBanner" class="pizza-banner" hidden>
+    <div class="pizza-banner-copy">
+      <span data-i="pizzaEyebrow">قسم متخصص</span>
+      <h2 data-i="pizzaTitle">قواعد البيتزا وعجائنها</h2>
+      <p data-i="pizzaText">صور منفصلة للقواعد الجاهزة وعجينة البيتزا، من القاعدة الرقيقة إلى قواعد الميني.</p>
+      <small>PIZZA BASES & DOUGH</small>
+    </div>
+    <div class="pizza-banner-art" aria-hidden="true"><span>◎</span><i>✳</i></div>
+  </section>
+
+  <div class="catalog-toolbar">
+    <div><span class="catalog-kicker" data-i="catalogKicker">المجموعة المختارة</span><b id="catalogTitle" data-i="catalogTitle">كل أصناف المخبوزات</b></div>
+    <span id="catalogResult" class="catalog-result"></span>
+  </div>
+  <div class="catalog" id="catalog"></div>
+  <div id="emptyState" class="empty" hidden data-i="empty">لا توجد نتائج. جرّب كلمة بحث أخرى.</div>
+</section>
+
+<section class="guide" id="about">
+  <div class="guide-intro">
+    <span class="eyebrow dark"><i></i><span data-i="guideEyebrow">دليل المواصفات</span></span>
+    <h2 data-i="guideTitle">تفاصيل تساعدك على فهم كل صنف</h2>
+    <p data-i="guideText">تختلف الأوزان والمقاسات حسب وصفة المخبز والسوق والعميل. القيم المذكورة في بطاقات الموسوعة نطاقات إرشادية شائعة وليست مواصفة إلزامية.</p>
+  </div>
+  <div class="spec-grid">
+    <article><b>01</b><strong data-i="weight">الوزن</strong><span data-i="weightText">وزن القطعة أو العبوة بالغرام أو الكيلوغرام.</span></article>
+    <article><b>02</b><strong data-i="size">المقاس</strong><span data-i="sizeText">القطر أو الطول أو العرض أو السماكة.</span></article>
+    <article><b>03</b><strong data-i="use">الاستخدام</strong><span data-i="useText">نوع الساندويش أو الوجبة المناسبة.</span></article>
+    <article><b>04</b><strong data-i="storage">التخزين</strong><span data-i="storageText">درجة الحفظ وطريقة التقديم والتجهيز.</span></article>
+  </div>
+</section>
+
+<section class="note-strip"><span>✳</span><p data-i="note">ملاحظة: الأوزان والمقاسات تقريبية للتعريف والمقارنة. يجب اعتماد مواصفة المورد أو بطاقة المنتج عند الشراء أو التصنيع.</p></section>
+</main>
+
+<footer>
+  <div class="footer-brand"><span class="brand-mark"><span>Y</span><i>✦</i></span><div><b data-i="brand">موسوعة يزن للمخبوزات العالمية</b><small>YAZAN'S WORLD BAKERY ENCYCLOPEDIA</small></div></div>
+  <span data-i="footerText">مرجع معرفي لعالم الخبز والمخبوزات</span>
+  <span>© <span id="year"></span></span>
+</footer>
+
+<div class="modal-backdrop" id="modal" hidden>
+  <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+    <div class="modal-image-wrap"><img id="modalImage" alt=""><div id="modalFallback" hidden></div></div>
+    <button id="modalFav" class="modal-fav" aria-label="Save to favorites">☆</button>
+    <div class="modal-body"><span class="eyebrow dark" id="modalCategory"></span><h2 id="modalTitle"></h2><p id="modalDescription"></p><div class="modal-specs" id="modalSpecs"></div><div class="modal-uses"><b data-i="uses">الاستخدامات الشائعة</b><p id="modalUses"></p></div></div>
+  </section>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
