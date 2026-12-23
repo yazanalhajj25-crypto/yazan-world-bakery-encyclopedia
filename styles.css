@@ -382,3 +382,7 @@ footer>span{color:#d1b9b3}
 .product-image .sprite-photo{min-height:100%}
 .modal-sprite{min-height:420px}
 @media(max-width:560px){.modal-sprite{min-height:190px}}
+
+.modal-close{color:#5a172a;background:#fff8ee;border:1px solid #e6d3c1}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #c99a55;outline-offset:3px}
+.filter:focus-visible,.product-card:focus-visible{outline:2px solid #a64a5c;outline-offset:2px}
