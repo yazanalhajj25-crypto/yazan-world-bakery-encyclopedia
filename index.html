@@ -7,13 +7,13 @@
 <title>موسوعة يزن للمخبوزات العالمية | Yazan World Bakery Encyclopedia</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261224-showcase-10">
+<link rel="stylesheet" href="styles.css?v=20261224-showcase-11">
 </head>
 <body>
 <header class="topbar">
  <a class="brand" href="#home"><span class="brand-mark">Y</span><span class="brand-copy"><b>موسوعة يزن</b><small>للمخبوزات العالمية</small></span></a>
  <nav class="main-nav"><a class="nav-link active" href="#home" data-i="navHome">الرئيسية</a><a class="nav-link" href="#categories" data-i="navCategories">الأقسام</a><a class="nav-link" href="#library" data-i="explore">المنتجات</a><a class="nav-link" href="#about" data-i="about">عن الموسوعة</a></nav>
- <div class="top-tools"><label class="header-search"><span>⌕</span><input id="searchInput" type="search" data-placeholder="placeholder" placeholder="ابحث عن منتج..."></label><button id="langBtn" class="lang-btn">EN</button></div>
+ <div class="top-tools"><label class="header-search"><span>⌕</span><input id="searchInput" type="search" data-placeholder="placeholder" placeholder="ابحث عن منتج..."><button id="clearSearch" aria-label="Clear search">×</button></label><button id="langBtn" class="lang-btn">EN</button></div>
 </header>
 <main>
 <section class="hero" id="home">
@@ -27,7 +27,7 @@
  <div class="category-cards" id="filters"></div>
 </section>
 <section class="products-section" id="library">
- <div class="products-heading"><div><span class="section-overline" data-i="library">الموسوعة</span><h2 data-i="explore">تصفح المنتجات</h2><p data-i="libraryText">اكتشف التفاصيل والمقاسات والأوزان والاستخدامات.</p></div><div class="products-actions"><button id="favoritesBtn" class="tool-btn">☆ <span data-i="favorites">المفضلة</span></button><label class="sort-wrap"><span data-i="sort">ترتيب</span><select id="sortSelect"><option value="default" data-i="sortDefault">افتراضي</option><option value="az" data-i="sortAZ">الاسم أ–ي</option><option value="za" data-i="sortZA">الاسم ي–أ</option></select></label><span id="resultCount" class="result-count"></span></div></div>
+ <div class="products-heading"><div><span class="section-overline" data-i="library">الموسوعة</span><h2 data-i="explore">تصفح المنتجات</h2><p data-i="libraryText">اكتشف التفاصيل والمقاسات والأوزان والاستخدامات.</p></div><div class="products-actions"><button id="favoritesBtn" class="tool-btn">☆ <span data-i="favorites">المفضلة</span></button><label class="sort-wrap"><span data-i="sort">ترتيب</span><select id="sortSelect"><option value="default" data-i="sortDefault">افتراضي</option><option value="az" data-i="sortAZ">الاسم أ–ي</option><option value="za" data-i="sortZA">الاسم ي–أ</option></select></label><span id="resultCount" class="result-count"></span><span id="photoCount" hidden></span></div></div>
  <div class="products-layout"><aside class="sidebar"><h3 data-i="browseBy">الأقسام</h3><div id="sideFilters" class="side-filters"></div></aside><div class="products-main">
  <section id="pizzaBanner" class="pizza-banner" hidden><span data-i="pizzaEyebrow">مجموعة متخصصة</span><h2 data-i="pizzaTitle">قواعد البيتزا وعجائنها</h2><p data-i="pizzaText">قواعد وعجائن بيتزا بأشكال ومقاسات مختلفة.</p></section>
  <div class="catalog-toolbar"><h3 id="catalogTitle" data-i="catalogTitle">كل أصناف المخبوزات</h3><span id="catalogResult" class="catalog-result"></span></div>
@@ -38,5 +38,5 @@
 </main>
 <footer><div class="footer-brand"><span class="brand-mark">Y</span><div><b>موسوعة يزن للمخبوزات العالمية</b><small>YAZAN WORLD BAKERY ENCYCLOPEDIA</small></div></div><span data-i="footerText">مرجع معرفي لعالم الخبز والمخبوزات</span><span>© <span id="year"></span></span></footer>
 <div class="modal-backdrop" id="modal" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div class="modal-image-wrap"><img id="modalImage" alt=""><div id="modalSprite" class="modal-sprite" hidden></div><div id="modalFallback" hidden></div></div><button id="modalFav" class="modal-fav" aria-label="Save to favorites">☆</button><div class="modal-body"><span class="eyebrow dark" id="modalCategory"></span><h2 id="modalTitle"></h2><p id="modalDescription"></p><div class="modal-specs" id="modalSpecs"></div><div class="modal-uses"><b data-i="uses">الاستخدامات الشائعة</b><p id="modalUses"></p></div></div></section></div>
-<script src="data.js?v=20261224-showcase-10"></script><script src="app.js?v=20261224-showcase-10"></script>
+<script src="data.js?v=20261224-showcase-11"></script><script src="app.js?v=20261224-showcase-11"></script>
 </body></html>
