@@ -9,21 +9,17 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261224-wine-05">
+<link rel="stylesheet" href="styles.css?v=20261224-editorial-06">
 </head>
 <body>
 <header class="topbar">
   <a class="brand" href="#" aria-label="Yazan's World Bakery Encyclopedia">
-    <span class="brand-mark"><span>Y</span><i>✦</i></span>
-    <span class="brand-copy"><b data-i="brand">موسوعة يزن للمخبوزات العالمية</b><small>YAZAN'S WORLD BAKERY ENCYCLOPEDIA</small></span>
+    <span class="brand-mark" aria-hidden="true">✺</span>
+    <span class="brand-copy"><b data-i="brand">موسوعة يزن للمخبوزات العالمية</b><small>YAZAN WORLD BAKERY ENCYCLOPEDIA</small></span>
   </a>
-  <nav class="main-nav" aria-label="Main navigation">
-    <a href="#library" class="nav-link active"><span class="nav-dot">⌂</span><span data-i="navHome">الرئيسية</span></a>
-    <a href="#filters" class="nav-link"><span class="nav-dot">▦</span><span data-i="navCategories">الأقسام</span></a>
-    <a href="#about" class="nav-link"><span class="nav-dot">ⓘ</span><span data-i="about">عن الموسوعة</span></a>
-  </nav>
+  <div class="header-title"><b data-i="brand">موسوعة يزن للمخبوزات العالمية</b><span>Yazan World Bakery Encyclopedia</span></div>
   <div class="top-actions">
-    <button id="langBtn" class="lang-btn">English <span>↗</span></button>
+    <button id="langBtn" class="lang-btn">AR <span>|</span> EN</button>
   </div>
 </header>
 
@@ -33,22 +29,18 @@
     <span class="eyebrow"><i></i><span data-i="eyebrow">مرجعك الشامل لعالم المخبوزات</span></span>
     <h1 data-i="heroTitle">اكتشف عالم الخبز<br><em>من حول العالم</em></h1>
     <p data-i="heroText">موسوعة معرفية تجمع أنواع الخبز والمخبوزات، أسمائها، مواصفاتها، أوزانها، مقاساتها واستخداماتها في مكان واحد.</p>
-    <div class="hero-points">
-      <span><b>01</b><span data-i="point1">عربي وإنجليزي</span></span>
-      <span><b>02</b><span data-i="point2">تصنيفات عالمية</span></span>
-      <span><b>03</b><span data-i="point3">مواصفات عملية</span></span>
+    <div class="hero-stats">
+      <div><b id="categoryCount">11</b><span data-i="groups">قسم</span></div>
+      <i></i><div><b id="itemCount">89</b><span data-i="count">صنف</span></div>
+      <i></i><div><b>AR / EN</b><span data-i="point1">عربي وإنجليزي</span></div>
+      <i></i><div><b>✦</b><span data-i="point3">مواصفات عملية</span></div>
     </div>
   </div>
-  <div class="hero-art" aria-label="Freshly baked bread">
-    <div class="hero-photo"></div>
-    <div class="hero-photo-shade"></div>
-    <div class="hero-caption"><span>THE WORLD OF BAKERY</span><b>Made to be explored.</b></div>
-    <div class="floating-note">
-      <div><strong id="itemCount">89</strong><span data-i="count">صنف</span></div>
-      <i></i>
-      <div><strong id="categoryCount">11</strong><span data-i="groups">تصنيفاً رئيسياً</span></div>
-    </div>
-  </div>
+  <div class="hero-caption"><span>THE WORLD OF BAKERY</span><b>Crafted around the world.</b></div>
+</section>
+<section class="category-showcase">
+ <div class="category-topline"><b data-i="browseBy">تصفّح حسب النوع</b><span data-i="chooseCategory">اختر قسماً لعرض أصنافه</span></div>
+ <div class="category-track" id="filters"></div>
 </section>
 
 <section class="search-area" id="library">
@@ -126,7 +118,7 @@
     <div class="modal-body"><span class="eyebrow dark" id="modalCategory"></span><h2 id="modalTitle"></h2><p id="modalDescription"></p><div class="modal-specs" id="modalSpecs"></div><div class="modal-uses"><b data-i="uses">الاستخدامات الشائعة</b><p id="modalUses"></p></div></div>
   </section>
 </div>
-<script src="data.js?v=20261224-wine-05"></script>
-<script src="app.js?v=20261224-wine-05"></script>
+<script src="data.js?v=20261224-editorial-06"></script>
+<script src="app.js?v=20261224-editorial-06"></script>
 </body>
 </html>
