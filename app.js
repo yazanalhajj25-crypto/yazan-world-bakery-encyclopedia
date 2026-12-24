@@ -4,7 +4,7 @@ let lang="ar",active="all",query="",favoritesOnly=false,sortMode="default",favor
 const $=s=>document.querySelector(s),tr=k=>words[lang][k]||k,esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function norm(s){return String(s??"").toLowerCase().normalize("NFD").replace(/[\u064B-\u065F\u0670]/g,"").replace(/[أإآ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").replace(/ـ/g," ").trim()}
 function catName(id){const c=categories.find(v=>v[0]===id);return c?(lang==="ar"?c[1]:c[2]):id}
-function updateStats(){$("#categoryCount").textContent=categories.length-1;$("#itemCount").textContent=BAKERY_ITEMS.length;$("#photoCount").textContent=BAKERY_ITEMS.filter(x=>x.img||x.id>=90).length+" "+tr("allPhotos")}
+function updateStats(){$("#categoryCount").textContent=categories.length-1;$("#itemCount").textContent=BAKERY_ITEMS.length;$("#photoCount").textContent=BAKERY_ITEMS.filter(x=>x.img).length+" "+tr("allPhotos")}
 function setLang(){document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";document.querySelectorAll("[data-i]").forEach(el=>el.innerHTML=tr(el.dataset.i));document.querySelectorAll("[data-placeholder]").forEach(el=>el.placeholder=tr(el.dataset.placeholder));$("#langBtn").textContent=lang==="ar"?"English":"العربية";renderFilters();renderCards();updateStats()}
 function renderFilters(){
  const categoryRows=categories.filter(([id])=>id!=="all");
